@@ -1,0 +1,55 @@
+# ROS2 build and install directories
+/build/
+install/
+log/
+colcon_logs/
+
+# Internal planning files
+PRIORITY_*.md
+REFACTORING_PLAN.md
+
+# Duplicate directories
+/src/
+
+# CMake build system
+CMakeCache.txt
+CMakeFiles/
+Makefile
+CMakeScripts/
+*.cmake
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.bak
+*~
+*.swp
+*.swo
+
+# Object files
+*.o
+*.a
+*.so
+*.lo
+*.lai
+*.la
+*.dll
+*.dylib
+
+# Python cache
+__pycache__/
+
+# ROS 2 specific files
+*.launch.pyc
+*.launch.xml
+*.pyc
+*.pyo
+
+# Coverage directory (for test coverage tools)
+.coverage/
+
+# Package specific files
+*.log

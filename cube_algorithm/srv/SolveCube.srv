@@ -1,0 +1,5 @@
+cube_algorithm/CubeFace[6] cube_faces
+---
+bool success
+string moves_json
+string error_message
